@@ -316,3 +316,5 @@
 [呆鹅云官方注册入口](https://a.ggddxx.com/?s=gosillygoose)
 
 如果访问不了，可以[点击此处](https://ggddxx.com/)查看其他可用机场。
+
+更新日期：2026年12月21日
